@@ -1,0 +1,17 @@
+node_modules/
+dist/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+.env
+.env.*
+*.log
+.tmp-tests/
+
+*.db
+*.sqlite
+*.sqlite3
+FY_Hospital_Raw_Data/

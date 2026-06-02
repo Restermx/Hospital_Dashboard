@@ -1,0 +1,57 @@
+{
+  "selectedMonth": "2025-04",
+  "kpis": [
+    {
+      "key": "visit_total",
+      "label": "门急诊人次",
+      "value": 1247.0,
+      "unit": "人次",
+      "tone": "blue"
+    },
+    {
+      "key": "admission_count",
+      "label": "入院人数",
+      "value": 216,
+      "unit": "人",
+      "tone": "green"
+    },
+    {
+      "key": "total_revenue",
+      "label": "总收入",
+      "value": 3548918.19,
+      "unit": "元",
+      "tone": "amber"
+    },
+    {
+      "key": "stock_alert_count",
+      "label": "库存预警",
+      "value": 1,
+      "unit": "项",
+      "tone": "purple"
+    },
+    {
+      "key": "quality_event_count",
+      "label": "质量事件",
+      "value": 29,
+      "unit": "例",
+      "tone": "rose"
+    }
+  ],
+  "warnings": [
+    {
+      "label": "运营总览",
+      "value": "正常",
+      "tone": "success"
+    },
+    {
+      "label": "财务风险",
+      "value": "关注",
+      "tone": "warning"
+    },
+    {
+      "label": "库存风险",
+      "value": "关注",
+      "tone": "warning"
+    }
+  ]
+}

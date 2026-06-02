@@ -1,0 +1,9 @@
+{
+  "database": "fy_hospital_dw.db",
+  "latestMonth": "2026-01",
+  "profile": {
+    "table_name": "ads_hospital_overview",
+    "row_count": 13,
+    "load_time": "2026-04-12 22:30:01"
+  }
+}
