@@ -3,9 +3,31 @@
 ## Goal
 
 Create a standalone public GitHub-ready project named `Hospital Dashboard`.
-The project keeps the existing seven dashboard modules, month filtering, and
-department filtering, while removing the login flow and the runtime Flask API.
-The deployed site must work as a static Vue/Vite application on Vercel.
+The project is a demonstration copy derived from the existing visualization
+project. It keeps the existing seven dashboard modules, month filtering, and
+department filtering, while removing the login flow and the runtime Flask API
+from the copy only. The deployed site must work as a static Vue/Vite
+application on Vercel.
+
+## Source Project Preservation
+
+The existing workspace project remains unchanged. Its original `frontend/`,
+`backend/`, SQLite warehouse, raw data, login page, authentication store, Flask
+authentication module, and local development workflow stay in place.
+
+Implementation work happens only inside the new sibling directory:
+
+```text
+New project/
+  frontend/                 original frontend, unchanged
+  backend/                  original backend, unchanged
+  fy_hospital_dw.db         original local warehouse, unchanged
+  Hospital Dashboard/       copied and simplified public demonstration version
+```
+
+The new repository copies the reusable frontend files from the original
+project, then removes login-specific files and replaces runtime API access with
+static snapshot access inside the copy.
 
 ## Scope
 
@@ -17,7 +39,7 @@ The new project includes:
 - GitHub and Vercel deployment documentation.
 - SPA route fallback configuration for direct navigation.
 
-The new project excludes:
+The new demonstration repository excludes:
 
 - Login page, authentication store, route guards, session handling, user badge,
   role label, and logout button.
@@ -42,8 +64,8 @@ local SQLite warehouse
   -> Vercel static hosting
 ```
 
-The SQLite warehouse is an export input only. It is never copied into the new
-repository.
+The original SQLite warehouse is an export input only. It stays in the source
+workspace and is never copied into the new repository.
 
 ## Static Snapshot Layout
 
